@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - Student Grade Computation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="AddSection.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand__logo" aria-hidden="true">G</span>
+      <span class="brand__name">Student Grade Computation</span>
+    </div>
+    <span class="role">Instructor</span>
+  </header>
+
+  <main class="page">
+    <div class="page__head">
+      <div>
+        <h1 class="page__title">Dashboard</h1>
+        <p class="page__subtitle">Sections for the selected school year and semester.</p>
+      </div>
+      <div class="term">
+        <label class="term__label" for="term">School year and semester</label>
+        <select class="select" id="term">
+          <option>2026-2027 1st Sem</option>
+          <option>2026-2027 2nd Sem</option>
+          <option>2025-2026 1st Sem</option>
+          <option>2025-2026 2nd Sem</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Shown when Next Semester is clicked with no completed sections -->
+    <div class="alert" id="alert" role="alert" hidden>
+      You cannot go to the next semester yet.<br />
+      Add and complete at least one section first.
+    </div>
+
+    <div class="row">
+      <h2 class="section-title">Active sections</h2>
+      <button class="btn" type="button">+ Add Section</button>
+    </div>
+    <div class="empty">No active sections yet. Click Add Section to start.</div>
+
+    <h2 class="section-title section-title--spaced">Completed sections</h2>
+    <div class="empty">No completed sections yet.</div>
+
+    <div class="footer-row">
+      <span class="hint">Available when all sections are completed.</span>
+      <button class="btn" type="button" id="next-sem">Next Semester</button>
+    </div>
+
+    <a class="link" href="#">Group guide (not part of the program)</a>
+  </main>
+
+  <script>
+    // Demo behavior: with no completed sections, show the warning.
+    document.getElementById("next-sem").addEventListener("click", function () {
+      document.getElementById("alert").hidden = false;
+    });
+  </script>
+</body>
+</html>
