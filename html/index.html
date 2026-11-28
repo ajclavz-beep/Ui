@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grading Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <!-- Left: intro panel -->
+    <section class="intro">
+      <div class="intro__inner">
+        <div class="brand">
+          <span class="brand__logo" aria-hidden="true">G</span>
+          <span class="brand__name">Student Grade Computation</span>
+        </div>
+        <h1 class="intro__title">Compute student grades quickly and accurately.</h1>
+        <p class="intro__text">
+          Choose the school year and semester to begin. Then add your sections.
+        </p>
+      </div>
+    </section>Testing
+
+    <!-- Right: start card -->
+    <section class="start">
+      <div class="card">
+        <h2 class="card__title">Start</h2>
+        <p class="card__subtitle">Select the school year and semester.</p>
+
+        <form id="start-form">
+          <label class="field__label" for="school-year">School year</label>
+          <select class="field__select" id="school-year" name="school-year">
+            <option>2026-2027</option>
+            <option>2025-2026</option>
+            <option>2024-2025</option>
+          </select>
+
+          <label class="field__label" for="semester">Semester</label>
+          <select class="field__select" id="semester" name="semester">
+            <option>1st Sem</option>
+            <option>2nd Sem</option>
+          </select>
+
+          <button class="btn" type="submit">Start</button>
+        </form>
+
+        <a class="card__link" href="#">Group guide (not part of the program)</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
